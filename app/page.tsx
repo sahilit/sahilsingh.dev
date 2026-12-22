@@ -1,32 +1,51 @@
 "use client";
 
+import { useCallback, useEffect, useState } from "react";
 import { Header } from "./components/Header";
 import { HeroSection } from "./contents/HeroSection";
-import { About } from "./contents/About";
+import { IntroSection } from "./contents/IntroSection";
+import { AboutSection } from "./contents/AboutSection";
+import { ProjectsSection } from "./contents/ProjectsSection";
 import { WorkExperience } from "./contents/WorkExperience";
+import { CredentialsSection } from "./contents/CredentialsSection";
+import { TestimonialsSection } from "./contents/TestimonialsSection";
 import { Footer } from "./components/Footer";
 
 import { useThemeStore } from "./store/theme";
 
 export default function Home() {
   const isDark = useThemeStore((state) => state.isDark)
+  const [introComplete, setIntroComplete] = useState(false)
+  const completeIntro = useCallback(() => setIntroComplete(true), [])
+
+  useEffect(() => {
+    if (!introComplete || !window.location.hash) return;
+    const target = document.getElementById(window.location.hash.slice(1));
+    target?.scrollIntoView();
+  }, [introComplete]);
 
   return (
-    <div 
-      className="min-h-screen text-foreground transition-colors"
+    <div
+      id="top"
+      className="site-dotted-background min-h-screen text-foreground"
+      data-theme={isDark ? "dark" : "light"}
       style={{
-        backgroundColor: isDark ? "hsl(0 0% 0%)" : "hsl(0 0% 98%)",
         color: isDark ? "hsl(0 0% 100%)" : "hsl(0 0% 10%)",
       }}
     > 
-      <Header />
+      <Header introComplete={introComplete} />
       <main>
-        <HeroSection />
-        <About />
-        <WorkExperience />
+        <IntroSection introComplete={introComplete} onIntroComplete={completeIntro} />
+        <div hidden={!introComplete} className={introComplete ? "page-reveal sm:pb-24" : undefined}>
+          <HeroSection />
+          <AboutSection />
+          <ProjectsSection />
+          <WorkExperience />
+          <CredentialsSection />
+          <TestimonialsSection />
+        </div>
       </main>
-      <Footer />
-      <div className="h-screen"/>
+      {introComplete && <Footer />}
     </div>
   );
 }

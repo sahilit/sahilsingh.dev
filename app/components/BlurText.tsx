@@ -3,6 +3,7 @@ import type { Variants } from "motion/react";
 
 interface BlurTextProps {
   text: string;
+  as?: "p" | "span";
   animateBy?: "words" | "chars";
   delay?: number;
   duration?: number;
@@ -11,11 +12,13 @@ interface BlurTextProps {
 
 export function BlurText({
   text,
+  as = "p",
   animateBy = "words",
   delay = 0.05,
   duration = 0.6,
   className = "",
 }: BlurTextProps) {
+  const Container = as === "span" ? motion.span : motion.p;
   const segments = animateBy === "words" ? text.split(" ") : text.split("");
 
   const containerVariants: Variants = {
@@ -45,7 +48,7 @@ export function BlurText({
   };
 
   return (
-    <motion.p
+    <Container
       aria-label={text}
       className={className}
       variants={containerVariants}
@@ -67,6 +70,6 @@ export function BlurText({
           {animateBy === "words" && index < segments.length - 1 ? "\u00A0" : ""}
         </motion.span>
       ))}
-    </motion.p>
+    </Container>
   );
 }

@@ -1,43 +1,31 @@
-import { useThemeStore } from "../store/theme";
+import { Download } from "lucide-react";
+import { resumeUrl } from "../constants/profile";
 
-export const Header = () => {
-  const isDark = useThemeStore((state) => state.isDark)
-  const setIsDark = useThemeStore((state) => state.setIsDark)
-
-  const toggleTheme = () => {
-    const newTheme = !isDark;
-    setIsDark(newTheme);
-    if (newTheme) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
-  };
-
+export const Header = ({ introComplete, homeHref = "#top" }: { introComplete: boolean; homeHref?: string }) => {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 px-6 py-6">
-      <nav className="flex items-center justify-between max-w-screen-2xl mx-auto">
-        {/* Signature */}
-        <div className="text-4xl" style={{ color: isDark ? "hsl(0 0% 100%)" : "hsl(0 0% 10%)", fontFamily: "'Brush Script MT', 'Lucida Handwriting', cursive" }}>
-          S
-        </div>
-
-        {/* Theme Toggle */}
-        <button
-          type="button"
-          onClick={toggleTheme}
-          className="relative w-16 h-8 rounded-full hover:opacity-80 transition-opacity"
-          style={{ backgroundColor: isDark ? "hsl(0 0% 15%)" : "hsl(0 0% 90%)" }}
-          aria-label="Toggle theme"
+    <header className="fixed top-0 left-0 right-0 z-50 bg-black/85 px-4 py-3 backdrop-blur-md sm:px-6 sm:py-4 min-[1380px]:bg-transparent min-[1380px]:backdrop-blur-none">
+      <nav className="mx-auto flex max-w-screen-2xl items-center justify-between gap-3">
+        <a
+          href={homeHref}
+          className="intro-nav-name inline-flex items-center gap-[0.3em] font-mono font-bold leading-none tracking-[-0.05em] text-brand whitespace-nowrap"
+          style={{ pointerEvents: introComplete ? "auto" : "none" }}
+          tabIndex={introComplete ? undefined : -1}
+          aria-hidden={!introComplete}
         >
-          <div
-            className="absolute top-1 left-1 w-6 h-6 rounded-full transition-transform duration-300"
-            style={{
-              backgroundColor: isDark ? "hsl(0 0% 100%)" : "hsl(0 0% 10%)",
-              transform: isDark ? "translateX(2rem)" : "translateX(0)",
-            }}
-          />
-        </button>
+          <span id="intro-target-first" className={introComplete ? "block origin-top-left" : "invisible block origin-top-left"}>SAHIL</span>
+          <span id="intro-target-last" className={introComplete ? "block origin-top-left" : "invisible block origin-top-left"}>SINGH</span>
+        </a>
+
+        <a
+          href={resumeUrl}
+          download
+          aria-hidden={!introComplete}
+          tabIndex={introComplete ? undefined : -1}
+          className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border border-brand bg-transparent px-3 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:px-4 ${introComplete ? "visible" : "invisible"}`}
+        >
+          <Download size={16} aria-hidden="true" />
+          <span className="sm:hidden">Resume</span><span className="hidden sm:inline">Download Resume</span>
+        </a>
       </nav>
     </header>
   )

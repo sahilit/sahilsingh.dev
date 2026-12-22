@@ -3,6 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  scrollbar-gutter: stable;
 }
 
 @theme inline {
@@ -28,4 +29,38 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.intro-nav-name {
+  font-size: clamp(1.2rem, 6vw, 1.75rem);
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+.page-reveal {
+  animation: page-reveal 450ms ease-out both;
+}
+
+.site-dotted-background,
+.project-surface {
+  background-color: var(--dot-background, #101111);
+  background-image: radial-gradient(var(--dot-color, #292a2a) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-attachment: fixed;
+}
+
+.site-dotted-background[data-theme="light"] {
+  --dot-background: #fafafa;
+  --dot-color: #dedede;
+}
+
+@keyframes page-reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-reveal { animation: none; }
 }
