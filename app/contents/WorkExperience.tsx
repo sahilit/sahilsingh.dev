@@ -9,11 +9,11 @@ const experienceSteps: ExperienceStep[] = [
     company: "Circle",
     role: "Software Engineer 2",
     period: "04/2026 - 09/2026, 6 months",
+    location: "Remote, India",
     // status: { text: "Present", tone: "positive" },
-    stack: ["AI skills", "AI workflows", "React", "Next.js", "Tailwind", "Zustand"],
-    achievement:
-      "Built a design system adopted by 4 product teams within 30 days",
+    stack: ["AI workflows", "AI agents", "Reusable skills", "React", "Next.js", "Tailwind", "Zustand"],
     description: [
+      "Created AI workflows, reusable skills, and agents to support frontend development.",
       "Build and maintain responsive frontend components for dashboards, developer tools, and payment workflows.",
       "Collaborate with Product and Design to implement user interfaces for core payment experiences such as transfers, balances, and transactions.",
       "Contribute to sample applications and developer tools that help customers integrate with Circle's APls.",
@@ -29,9 +29,10 @@ const experienceSteps: ExperienceStep[] = [
     company: "Leap Wallet",
     role: "Software Engineering Consultant",
     period: "07/2023 - 03/2026, 2 years 9 months",
-    stack: ["Extension", "Expo", "AI skills", "Zustand", "Tailwind", "React", "React Native"],
-    achievement: "Rebuilt the entire dashboard UI and cut user drop-off by 40%",
+    location: "Remote, India",
+    stack: ["AI workflows", "AI agents", "Reusable skills", "Extension", "Expo", "Zustand", "Tailwind", "React", "React Native"],
     description: [
+      "Created AI workflows, reusable skills, and agents for fintech and Web3 wallet development.",
       "Integrated Aggregated View across mobile, increasing user engagement by 20%.",
       "Rolled out Compass V2 and Leap V2 with redesigned modules, introducing scalable architecture.",
       "Increased transaction success from 92% to over 99% by implementing safeguards.",
@@ -50,9 +51,8 @@ const experienceSteps: ExperienceStep[] = [
     company: "MakeO (Toothsi)",
     role: "Software Development Engineer 3 (SDE 3)",
     period: "08/2020 - 06/2023, 2 years 11 months",
+    location: "Remote, India",
     stack: ["Next.js", "Material Design", "React", "React Native", "Redux", "TypeScript"],
-    achievement:
-      "Designed and shipped a full marketing site solo in under a week",
     description: [
       "Integrated multi-vendor payment systems to support flexible checkout flows and EMI options, expanding the conversion funnel, and improving payment success rates by ~25%",
       "Implemented Fastlane CI/CD pipelines, reducing mobile build + deploy time from 1.5 hours to 10 minutes, enabling same-day hotfixes and 2x faster QA iteration cycles",
@@ -68,10 +68,9 @@ const experienceSteps: ExperienceStep[] = [
     company: "CryptoControl",
     role: "Frontend Engineer",
     period: "11/2018 - 07/2020, 1 years 9 months",
+    location: "Mumbai, India",
     // status: { text: "Ongoing · Personal", tone: "accent" },
     stack: ["React", "React Native", "Redux", "TypeScript", "Electron", "Ionic"],
-    achievement:
-      "3 shipped products with real users, 1 open source component library",
     description: [
       "Engineered real-time cryptocurrency analytics terminal displaying live market data, news, alerts, arbitrage, portfolio, and sentiment insights for thousands of active users.",
       "Optimized data rendering and API request flows, cutting dashboard load times by 40% and improving UI responsiveness under high data volume using web workers.",
@@ -84,10 +83,9 @@ const experienceSteps: ExperienceStep[] = [
     company: "Efurtherance",
     role: "Web Developer",
     period: "09/2017 - 09/2018, 1 years 1 months",
+    location: "Mumbai, India",
     // status: { text: "Ongoing · Personal", tone: "accent" },
     stack: ["JavaScript", "jQuery", "HTML", "CSS", "Bootstrap"],
-    achievement:
-      "3 shipped products with real users, 1 open source component library",
     description: [
       "Built interactive e-learning modules using HTML, CSS, jQuery, and JavaScript.",
       "Maintained and enhanced online educational content for better user experience.",
@@ -98,7 +96,8 @@ const experienceSteps: ExperienceStep[] = [
 
 export const WorkExperience = () => {
   return (
-    <Section 
+    <Section
+      className="py-8 text-neutral-100 sm:py-16 lg:py-24"
       title={"Stacks & Experience"} 
       eyebrow={"Where I’m good and where I learned from"} 
       children={

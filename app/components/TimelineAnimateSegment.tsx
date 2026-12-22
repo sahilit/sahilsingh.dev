@@ -21,7 +21,7 @@ export const TimelineAnimateSegment = ({
     <div
       aria-hidden="true"
       style={{ top: start, height: end - start }}
-      className="absolute left-7 w-0.5 -translate-x-1/2 overflow-hidden bg-transparent sm:left-9"
+      className="absolute left-3 w-0.5 -translate-x-1/2 overflow-hidden bg-transparent sm:left-9"
     >
       <motion.div
         style={{ height }}

@@ -55,13 +55,13 @@ export const TimelineAnimateRow = ({
         ref={indexRef}
         style={{ opacity, y }}
         aria-hidden="true"
-        className="absolute left-7 w-fit -translate-x-1/2 px-1 text-center text-lg font-semibold text-muted-foreground sm:left-9 sm:text-xl"
+        className="absolute left-3 w-fit -translate-x-1/2 px-1 text-center text-lg font-semibold text-muted-foreground sm:left-9 sm:text-xl"
       >
         {index}
       </motion.div>
       <motion.div
         style={{ opacity, y: contentY }}
-        className="min-w-0 pl-16 sm:pl-20"
+        className="min-w-0 pl-10 sm:pl-20"
       >
         {content}
       </motion.div>
