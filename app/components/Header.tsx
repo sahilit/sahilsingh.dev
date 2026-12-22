@@ -3,7 +3,7 @@ import { resumeUrl } from "../constants/profile";
 
 export const Header = ({ introComplete, homeHref = "#top" }: { introComplete: boolean; homeHref?: string }) => {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-black/85 px-4 py-3 backdrop-blur-md sm:px-6 sm:py-4 min-[1380px]:bg-transparent min-[1380px]:backdrop-blur-none">
+    <header className={`fixed top-0 left-0 right-0 px-4 py-3 sm:px-6 sm:py-4 ${introComplete ? "z-50 bg-black/85 backdrop-blur-md min-[1380px]:bg-transparent min-[1380px]:backdrop-blur-none" : "z-[70] bg-transparent"}`}>
       <nav className="mx-auto flex max-w-screen-2xl items-center justify-between gap-3">
         <a
           href={homeHref}
@@ -24,7 +24,7 @@ export const Header = ({ introComplete, homeHref = "#top" }: { introComplete: bo
           className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border border-brand bg-transparent px-3 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:px-4 ${introComplete ? "visible" : "invisible"}`}
         >
           <Download size={16} aria-hidden="true" />
-          <span className="sm:hidden">Resume</span><span className="hidden sm:inline">Download Resume</span>
+          <span>Resume</span>
         </a>
       </nav>
     </header>
