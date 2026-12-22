@@ -13,9 +13,16 @@ export const generateStaticParams = () => projects.map(({ slug }) => ({ slug }))
 
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
   const project = getProject((await params).slug);
-  return project
-    ? { title: `${project.name} | Sahil Singh`, description: project.description }
-    : { title: "Project not found | Sahil Singh" };
+  if (!project) return { title: "Project not found | Sahil Singh" };
+  const title = `${project.name} | Sahil Singh`;
+  const url = `/projects/${project.slug}`;
+  return {
+    title,
+    description: project.description,
+    alternates: { canonical: url },
+    openGraph: { type: "website", siteName: "Sahil Singh", title, description: project.description, url, images: [{ url: "/sahil-profile.png", width: 600, height: 549, alt: "Sahil Singh" }] },
+    twitter: { card: "summary", title, description: project.description, images: ["/sahil-profile.png"] },
+  };
 }
 
 export default async function ProjectPage({ params }: ProjectPageProps) {

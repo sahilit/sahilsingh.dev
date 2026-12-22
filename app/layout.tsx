@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { siteDescription, siteTitle, siteUrl } from "./constants/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,8 +14,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sahil Singh | Senior Frontend Engineer",
-  description: "Portfolio of Sahil Singh, a Senior Frontend Engineer building web and mobile experiences.",
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
+  icons: { icon: "/sahil-profile.png" },
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Sahil Singh",
+    title: siteTitle,
+    description: siteDescription,
+    url: "/",
+    images: [{ url: "/sahil-profile.png", width: 600, height: 549, alt: "Sahil Singh" }],
+  },
+  twitter: { card: "summary", title: siteTitle, description: siteDescription, images: ["/sahil-profile.png"] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

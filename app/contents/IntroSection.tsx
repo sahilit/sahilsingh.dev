@@ -98,7 +98,7 @@ export const IntroSection = ({
   }, [introComplete, onIntroComplete]);
 
   return (
-    <div className={introComplete ? "hidden" : "pointer-events-none relative z-[60] flex min-h-screen items-center justify-center"}>
+    <div className={introComplete ? "hidden" : "intro-screen fixed inset-0 z-[60] flex items-center justify-center bg-[#101111]"}>
       <h1
         ref={nameRef}
         aria-label="Sahil Singh"

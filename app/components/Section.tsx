@@ -26,7 +26,7 @@ export const Section = ({
           <div className="space-y-2">
             {title && (
               <p className={`text-lg font-medium italic sm:text-xl ${titleClassName}`}>
-                // {title}
+                {"// "}{title}
               </p>
             )}
             {eyebrow && (

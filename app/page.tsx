@@ -10,6 +10,8 @@ import { WorkExperience } from "./contents/WorkExperience";
 import { CredentialsSection } from "./contents/CredentialsSection";
 import { TestimonialsSection } from "./contents/TestimonialsSection";
 import { Footer } from "./components/Footer";
+import { profileLinks } from "./constants/profile";
+import { siteUrl } from "./constants/site";
 
 import { useThemeStore } from "./store/theme";
 
@@ -35,8 +37,18 @@ export default function Home() {
     > 
       <Header introComplete={introComplete} />
       <main>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Sahil Singh",
+          jobTitle: "Senior Frontend Engineer",
+          url: siteUrl,
+          image: `${siteUrl}/sahil-profile.png`,
+          sameAs: Object.values(profileLinks),
+        }).replace(/</g, "\\u003c") }} />
+        <noscript><style>{".intro-screen { display: none !important; }"}</style></noscript>
         <IntroSection introComplete={introComplete} onIntroComplete={completeIntro} />
-        <div hidden={!introComplete} className={introComplete ? "page-reveal sm:pb-24" : undefined}>
+        <div className={introComplete ? "page-reveal sm:pb-24" : "sm:pb-24"}>
           <HeroSection />
           <AboutSection />
           <ProjectsSection />

@@ -99,15 +99,14 @@ export const WorkExperience = () => {
     <Section
       className="py-8 text-neutral-100 sm:py-16 lg:py-24"
       title={"Stacks & Experience"} 
-      eyebrow={"Where I’m good and where I learned from"} 
-      children={
-        <TimelineAnimate
-          data={experienceSteps.map(({ id, ...step }) => ({
-            index: id,
-            content: <ExperienceCard {...step} />,
-          }))}
-        />
-      } 
-    />
+      eyebrow={"Where I’m good and where I learned from"}
+    >
+      <TimelineAnimate
+        data={experienceSteps.map(({ id, ...step }) => ({
+          index: id,
+          content: <ExperienceCard {...step} />,
+        }))}
+      />
+    </Section>
   )
 }
