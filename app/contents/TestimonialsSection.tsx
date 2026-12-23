@@ -36,7 +36,7 @@ export const TestimonialsSection = () => {
   return (
     <Section
       id="testimonials"
-      title="good words"
+      title="Good words"
       eyebrow="some good words from people I've worked with"
       className="py-12 text-neutral-200 sm:py-20 lg:py-24"
       contentClassName="space-y-10 lg:space-y-16"

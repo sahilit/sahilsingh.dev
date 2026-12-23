@@ -98,7 +98,7 @@ export const WorkExperience = () => {
   return (
     <Section
       className="py-8 text-neutral-100 sm:py-16 lg:py-24"
-      title={"Stacks & Experience"} 
+      title={"Experience"} 
       eyebrow={"Where I’m good and where I learned from"}
     >
       <TimelineAnimate

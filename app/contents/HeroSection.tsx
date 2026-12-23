@@ -74,7 +74,7 @@ export const HeroSection = () => {
 
         <p className='text-muted-foreground text-xl font-medium sm:text-2xl lg:text-3xl'>{role}</p>
 
-        <p className='text-base leading-relaxed text-muted'>
+        <p className='text-lg leading-relaxed text-muted'>
           Senior frontend engineer with 9+ years of experience building web and mobile
           products in fintech, Web3, healthcare, and EdTech. I work with React,
           React Native, TypeScript, and Next.js, lead frontend teams, design
