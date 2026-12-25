@@ -37,7 +37,7 @@ export const AboutSection = () => {
       <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:gap-10">
         <div className="w-36 shrink-0 overflow-hidden rounded-2xl bg-neutral-950 sm:w-48">
           <Image
-            src="/sahil-profile.png"
+            src="/sahil-bike.jpg"
             alt="Sahil Singh"
             width={600}
             height={549}

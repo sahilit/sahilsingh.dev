@@ -6,6 +6,10 @@
   scrollbar-gutter: stable;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -37,6 +41,10 @@ body {
 
 section[id] {
   scroll-margin-top: 5rem;
+}
+
+#projects {
+  scroll-margin-top: 1rem;
 }
 
 .page-reveal {

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react"
 import { AnimatePresence, motion, useReducedMotion } from "motion/react"
 import { ArrowRightIcon } from "lucide-react"
 import classNames from "classnames"
+import Image from "next/image"
 
 import { profileLinks } from "../constants/profile"
 import { Section } from "../components/Section"
@@ -70,17 +71,27 @@ export const HeroSection = () => {
           <GreetingWord greetings={greetings} />I’m {name} 👋🏻
         </p> */}
 
-        <h1 className='text-4xl font-semibold leading-[1.08] sm:text-5xl lg:text-5xl'>
-          Frontend and mobile engineer building reliable products at scale.
-        </h1>
+        <div className='grid grid-cols-1 gap-5 sm:grid-cols-[minmax(0,1fr)_18rem] sm:items-center sm:gap-x-8 sm:gap-y-6 lg:grid-cols-[minmax(0,1fr)_21rem]'>
+          <div className='w-36 sm:col-start-2 sm:row-span-2 sm:row-start-2 sm:-mb-12 sm:w-full sm:self-end'>
+            <Image
+              src='/sahil-profile.png'
+              alt='Sahil Singh'
+              width={600}
+              height={549}
+              sizes='(min-width: 1024px) 336px, (min-width: 640px) 288px, 144px'
+              className='block h-auto w-full'
+            />
+          </div>
+          <h1 className='text-4xl font-semibold leading-[1.08] sm:col-span-2 sm:row-start-1 sm:text-5xl lg:text-5xl'>
+            Frontend and mobile engineer building reliable products at scale.
+          </h1>
+          <p className='text-xl leading-relaxed text-muted sm:col-start-1 sm:row-start-2'>
+            I bring 9+ years of experience in React and React Native, from payment
+            flows and digital wallets to real-time analytics. I also lead frontend
+            teams and build AI-assisted development workflows.
+          </p>
 
-        <p className='text-xl leading-relaxed text-muted'>
-          I bring 9+ years of experience in React and React Native, from payment
-          flows and digital wallets to real-time analytics. I also lead frontend
-          teams and build AI-assisted development workflows.
-        </p>
-
-        <div className='flex flex-wrap items-center gap-3 pt-2'>
+        <div className='flex flex-wrap items-center gap-3 pt-2 sm:col-start-1 sm:row-start-3'>
           <a href='#projects' className='group inline-flex h-11 items-center justify-center gap-2.5 rounded-full border border-brand bg-transparent pr-5 pl-5 text-base font-semibold text-brand transition-[padding,background-color] duration-300 hover:bg-brand/10 hover:pl-3 focus-visible:pl-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand'>
             <span className='relative flex size-2.5 items-center justify-center overflow-hidden rounded-full bg-brand transition-all duration-300 group-hover:size-6.5 group-focus-visible:size-6.5'>
               <ArrowRightIcon aria-hidden='true' className='absolute size-4.5 -translate-x-3 text-neutral-950 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100' />
@@ -102,6 +113,7 @@ export const HeroSection = () => {
             </span>
             {connectAction.label}
           </a>
+        </div>
         </div>
       </div>
       <dl aria-label='Selected results' className='grid gap-5 border-t border-white/15 pt-7 sm:grid-cols-3 sm:gap-6'>
