@@ -2,7 +2,6 @@ import { ArrowRightIcon } from "lucide-react"
 import classNames from "classnames"
 import Image from "next/image"
 
-import { profileLinks } from "../constants/profile"
 import { Section } from "../components/Section"
 
 const results = [
@@ -12,7 +11,7 @@ const results = [
 ]
 
 export const HeroSection = () => {
-  const connectAction = { label: "Let's connect", href: profileLinks.linkedin }
+  const connectAction = { label: "Let's connect", href: "#contact" }
   const focusRing = 'focus-visible:ring-ring/60 focus-visible:border-ring outline-none focus-visible:ring-[3px]'
 
   return (

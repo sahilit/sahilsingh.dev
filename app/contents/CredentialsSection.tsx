@@ -9,8 +9,7 @@ const skillGroups = [
   { name: "Tools", icon: Wrench, skills: ["Expo", "GitHub Actions", "Fastlane", "Sentry", "Mixpanel"] },
 ];
 
-export const CredentialsSection = () => (
-  <>
+export const SkillsSection = () => (
     <Section id="skills" title="Technical skills" eyebrow="Tools and technologies" className="py-8 sm:py-12" contentClassName="space-y-6">
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {skillGroups.map(({ name, icon: Icon, skills }, index) => (
@@ -30,6 +29,10 @@ export const CredentialsSection = () => (
         ))}
       </div>
     </Section>
+);
+
+export const CredentialsSection = () => (
+  <>
     <Section id="education" title="Education" eyebrow="Academic background" className="py-8 sm:py-12">
       <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-neutral-900 p-5">
         <GraduationCap className="shrink-0 text-brand" aria-hidden="true" />

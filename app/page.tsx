@@ -7,8 +7,9 @@ import { IntroSection } from "./contents/IntroSection";
 import { AboutSection } from "./contents/AboutSection";
 import { ProjectsSection } from "./contents/ProjectsSection";
 import { WorkExperience } from "./contents/WorkExperience";
-import { CredentialsSection } from "./contents/CredentialsSection";
+import { CredentialsSection, SkillsSection } from "./contents/CredentialsSection";
 import { TestimonialsSection } from "./contents/TestimonialsSection";
+import { ContactSection } from "./contents/ContactSection";
 import { Footer } from "./components/Footer";
 import { profileLinks } from "./constants/profile";
 import { siteUrl } from "./constants/site";
@@ -52,9 +53,11 @@ export default function Home() {
           <HeroSection />
           <ProjectsSection />
           <WorkExperience />
+          <SkillsSection />
           <AboutSection />
           <CredentialsSection />
           <TestimonialsSection />
+          <ContactSection />
         </div>
       </main>
       {introComplete && <Footer />}
