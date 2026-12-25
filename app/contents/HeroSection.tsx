@@ -17,8 +17,8 @@ export const HeroSection = () => {
 
   return (
     <Section
-      className='flex min-h-screen items-center pt-20 pb-10 sm:pb-24'
-      contentClassName='space-y-10 py-6 sm:space-y-12 sm:py-10'
+      className='flex items-center pt-20 pb-10 sm:min-h-screen sm:pb-24'
+      contentClassName='space-y-0 py-6 sm:space-y-12 sm:py-10'
     >
       <div className='space-y-6'>
         <span className='bg-card text-primary border-border inline-flex h-6.5 w-fit items-center gap-1 rounded-full border px-2 text-xs font-medium'>

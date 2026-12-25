@@ -35,13 +35,13 @@ export const AboutSection = () => {
   return (
     <Section title="About me" eyebrow="Outside work" id="about">
       <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:gap-10">
-        <div className="w-full shrink-0 overflow-hidden rounded-2xl bg-neutral-950 sm:w-48">
+        <div className="w-36 shrink-0 overflow-hidden rounded-2xl bg-neutral-950 sm:w-48">
           <Image
             src="/sahil-bike.jpg"
             alt="Sahil Singh"
             width={600}
             height={549}
-            sizes="(min-width: 640px) 192px, calc(100vw - 32px)"
+            sizes="(min-width: 640px) 192px, 144px"
             className="block h-auto w-full bg-black contrast-105 saturate-75"
           />
         </div>
