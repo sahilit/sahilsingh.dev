@@ -1,5 +1,3 @@
-import { useEffect, useState } from "react"
-import { AnimatePresence, motion, useReducedMotion } from "motion/react"
 import { ArrowRightIcon } from "lucide-react"
 import classNames from "classnames"
 import Image from "next/image"
@@ -7,49 +5,7 @@ import Image from "next/image"
 import { profileLinks } from "../constants/profile"
 import { Section } from "../components/Section"
 
-const GreetingWord = ({ greetings, intervalMs = 2200 }: { greetings: string[]; intervalMs?: number }) => {
-  const [index, setIndex] = useState(0)
-  const reduceMotion = useReducedMotion()
-
-  useEffect(() => {
-    if (reduceMotion || greetings.length < 2) return
-
-    const timer = setInterval(() => setIndex(prev => (prev + 1) % greetings.length), intervalMs)
-
-    return () => clearInterval(timer)
-  }, [greetings.length, intervalMs, reduceMotion])
-
-  return (
-    <>
-      <span className='sr-only'>{greetings[0]}</span>
-      <span aria-hidden='true' className='mr-2 inline-grid overflow-hidden align-bottom'>
-        {/* Invisible sizers reserve space for the widest greeting so surrounding text doesn't shift */}
-        {greetings.map(word => (
-          <span key={word} className='invisible col-start-1 row-start-1 whitespace-nowrap'>
-            {word}
-          </span>
-        ))}
-
-        <AnimatePresence mode='popLayout' initial={false}>
-          <motion.span
-            key={greetings[index]}
-            initial={{ y: '100%', opacity: 0 }}
-            animate={{ y: '0%', opacity: 1 }}
-            exit={{ y: '-100%', opacity: 0 }}
-            transition={{ duration: 0.5, ease: 'easeInOut' }}
-            className='col-start-1 row-start-1 inline-block whitespace-nowrap'
-          >
-            {greetings[index]}
-          </motion.span>
-        </AnimatePresence>
-      </span>
-    </>
-  )
-}
-
 export const HeroSection = () => {
-  const greetings = ['Hello', 'नमस्ते', '你好', 'Ciao']
-  const name = 'Sahil'
   const connectAction = { label: "Let's connect", href: profileLinks.linkedin }
   const focusRing = 'focus-visible:ring-ring/60 focus-visible:border-ring outline-none focus-visible:ring-[3px]'
 
@@ -66,10 +22,6 @@ export const HeroSection = () => {
           </span>
           Available for new opportunities
         </span>
-
-        {/* <p className='text-2xl font-semibold text-neutral-300 sm:text-3xl'>
-          <GreetingWord greetings={greetings} />I’m {name} 👋🏻
-        </p> */}
 
         <div className='grid grid-cols-1 gap-5 sm:grid-cols-[minmax(0,1fr)_18rem] sm:items-center sm:gap-x-8 sm:gap-y-6 lg:grid-cols-[minmax(0,1fr)_21rem]'>
           <div className='w-36 sm:col-start-2 sm:row-span-2 sm:row-start-2 sm:-mb-12 sm:w-full sm:self-end'>
@@ -118,9 +70,9 @@ export const HeroSection = () => {
       </div>
       <dl aria-label='Selected results' className='grid gap-5 border-t border-white/15 pt-7 sm:grid-cols-3 sm:gap-6'>
         {[
+          { value: '5× productivity', label: 'with AI workflows at Circle' },
+          { value: '4 apps in 6 months', label: 'Founding engineer, led a team of 3' },
           { value: '92% → 99%+', label: 'transaction success at Leap Wallet' },
-          { value: '4 apps in 6 months', label: 'delivered at makeO' },
-          { value: '40% faster', label: 'dashboard load time at CryptoControl' },
         ].map(({ value, label }) => (
           <div key={value}>
             <dt className='text-sm text-neutral-400'>{label}</dt>

@@ -58,7 +58,13 @@ export const ExperienceCard = ({
 
       <ul className="list-disc space-y-2 pl-6 text-sm font-normal leading-relaxed text-neutral-300 marker:text-neutral-500 sm:pl-9 sm:text-base">
         {description.map((point, index) => (
-          <li key={index} className="pl-1">{point}</li>
+          <li key={index} className="pl-1">
+            {point.split(/(\*\*.*?\*\*)/g).map((part, partIndex) =>
+              part.startsWith("**") && part.endsWith("**") ? (
+                <strong key={partIndex} className="font-semibold text-neutral-100">{part.slice(2, -2)}</strong>
+              ) : part
+            )}
+          </li>
         ))}
       </ul>
     </div>

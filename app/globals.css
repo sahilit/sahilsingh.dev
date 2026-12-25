@@ -43,10 +43,6 @@ section[id] {
   scroll-margin-top: 5rem;
 }
 
-#projects {
-  scroll-margin-top: 1rem;
-}
-
 .page-reveal {
   animation: page-reveal 450ms ease-out both;
 }

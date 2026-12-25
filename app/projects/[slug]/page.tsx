@@ -9,6 +9,14 @@ import { getProject, projects } from "../../constants/projects";
 
 type ProjectPageProps = { params: Promise<{ slug: string }> };
 
+function highlightText(text: string) {
+  return text.split(/(\*\*.*?\*\*)/g).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**") ? (
+      <strong key={index} className="font-semibold text-neutral-100">{part.slice(2, -2)}</strong>
+    ) : part
+  );
+}
+
 export const generateStaticParams = () => projects.map(({ slug }) => ({ slug }));
 
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
@@ -40,16 +48,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <article>
           <div className="flex items-center gap-4 sm:gap-5">
             <ProjectMark project={project} />
-            <div>
-              <p className="text-base text-neutral-400 sm:text-xl">{project.name}</p>
-              <h1 className="mt-1 text-2xl font-medium tracking-tight sm:text-4xl">{project.role}</h1>
-            </div>
+            <h1 className="text-2xl font-medium tracking-tight sm:text-4xl">{project.name}</h1>
           </div>
           <dl className="mt-8 space-y-5 sm:mt-10 sm:space-y-6">
-            <div className="flex items-start gap-4">
-              <dt className="w-8 shrink-0 text-center text-xl" aria-label="Period">📅</dt>
-              <dd className="text-base text-neutral-300 sm:text-xl">{project.period} <span className="text-neutral-400">{project.duration}</span></dd>
-            </div>
             <div className="flex items-start gap-4">
               <dt className="w-8 shrink-0 text-center text-xl" aria-label="Technologies">🏅</dt>
               <dd className="flex flex-wrap gap-2">
@@ -63,20 +64,14 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               <dd><span className="block text-2xl font-semibold tracking-tight text-brand sm:text-3xl">{project.highlight}</span><span className="mt-1 block text-sm text-neutral-400">{project.highlightContext}</span></dd>
             </div>
           </dl>
-          <h2 className="mt-10 text-xl font-semibold text-brand sm:pl-12 sm:text-2xl">The work</h2>
-          <p className="mt-4 text-base leading-relaxed text-neutral-400 sm:pl-12 sm:text-xl sm:leading-relaxed">
-            {project.description}
-          </p>
-          <div className="mt-10 sm:pl-12">
-            <h2 className="text-xl font-semibold text-brand sm:text-2xl">My contribution</h2>
-            <ul className="mt-5 space-y-4 text-base leading-relaxed text-neutral-300 sm:text-lg">
+          <div className="mt-10 space-y-8 sm:pl-12">
+            <p className="text-base leading-relaxed text-neutral-300 sm:text-lg">{project.overview}</p>
+            <ul className="list-disc space-y-3 pl-5 text-base leading-relaxed text-neutral-300 marker:text-brand sm:text-lg">
               {project.contributions.map(contribution => (
-                <li key={contribution} className="flex gap-3">
-                  <span aria-hidden="true" className="text-brand">•</span>
-                  <span>{contribution}</span>
-                </li>
+                <li key={contribution} className="pl-1">{highlightText(contribution)}</li>
               ))}
             </ul>
+            <p className="text-base leading-relaxed text-neutral-300 sm:text-lg">{highlightText(project.outcome)}</p>
           </div>
         </article>
         <div className="mt-16 border-t border-white/10 pt-6">

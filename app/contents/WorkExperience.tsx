@@ -13,10 +13,10 @@ const experienceSteps: ExperienceStep[] = [
     // status: { text: "Present", tone: "positive" },
     stack: ["AI workflows", "AI agents", "Reusable skills", "React", "Next.js", "Tailwind", "Zustand"],
     description: [
-      "Created AI workflows, reusable skills, and agents to support frontend development.",
-      "Built responsive interfaces for dashboards, developer tools, and payment workflows, including transfers, balances, and transactions.",
-      "Contributed sample applications and developer tools for Circle API integrations, alongside internal tools for operations and customer support.",
-      "Reviewed code and resolved frontend issues with attention to usability, performance, and reliability."
+      "Created **AI workflows, reusable skills, and agents** to support frontend development.",
+      "Built **responsive interfaces** for dashboards, developer tools, and payment workflows, including transfers, balances, and transactions.",
+      "Contributed sample applications and developer tools for **Circle API integrations**, alongside internal tools for operations and customer support.",
+      "Reviewed code and resolved frontend issues with attention to **usability, performance, and reliability**."
     ],
   },
   {
@@ -28,11 +28,11 @@ const experienceSteps: ExperienceStep[] = [
     location: "Remote, India",
     stack: ["AI workflows", "AI agents", "Reusable skills", "Extension", "Expo", "Zustand", "Tailwind", "React", "React Native"],
     description: [
-      "Increased transaction success from 92% to over 99% by implementing safeguards.",
-      "Integrated an aggregated mobile portfolio, increasing user engagement by 20%.",
-      "Integrated end-to-end mobile testing, increasing coverage to 85% of critical journeys.",
-      "Reduced over-the-air update time from two minutes to 30 seconds and production fix turnaround by 80%.",
-      "Built a custom chains flow that cut release cycles by 80%."
+      "Increased **transaction success from 92% to over 99%** by implementing safeguards.",
+      "Integrated an aggregated mobile portfolio, **increasing user engagement by 20%**.",
+      "Integrated end-to-end mobile testing, increasing coverage to **85% of critical journeys**.",
+      "Reduced over-the-air update time **from two minutes to 30 seconds** and **production fix turnaround by 80%**.",
+      "Built a custom chains flow that **cut release cycles by 80%**."
     ],
   },
   {
@@ -44,10 +44,10 @@ const experienceSteps: ExperienceStep[] = [
     location: "Remote, India",
     stack: ["Next.js", "Material Design", "React", "React Native", "Redux", "TypeScript"],
     description: [
-      "Led three frontend engineers delivering four production apps in six months, achieving 60% code reuse and load times under two seconds.",
-      "Integrated multiple payment providers and EMI options, improving payment success rates by approximately 25%.",
-      "Built Fastlane CI/CD pipelines that reduced mobile build and deployment time from 90 minutes to 10 minutes.",
-      "Helped deliver the Dubai rollout in one week by adding language and currency support to the CMS and landing pages."
+      "Led a team of three frontend engineers to deliver **four production-ready apps in six months**, used by **800K–1M users**, with **60% code reuse** and **load times under two seconds**.",
+      "Integrated multiple payment providers and EMI options, improving **payment success rates by approximately 25%**.",
+      "Built Fastlane CI/CD pipelines that reduced mobile build and deployment time **from 90 minutes to 10 minutes**.",
+      "Helped deliver the **Dubai rollout in one week** by adding language and currency support to the CMS and landing pages."
     ],
   },
   {
@@ -60,9 +60,9 @@ const experienceSteps: ExperienceStep[] = [
     // status: { text: "Ongoing · Personal", tone: "accent" },
     stack: ["React", "React Native", "Redux", "TypeScript", "Electron", "Ionic"],
     description: [
-      "Engineered real-time cryptocurrency analytics terminal displaying live market data, news, alerts, arbitrage, portfolio, and sentiment insights for thousands of active users.",
-      "Optimized data rendering and API request flows, cutting dashboard load times by 40% and improving UI responsiveness under high data volume using web workers.",
-      "Integrated TradingView charting library and Elasticsearch-powered search, reducing time-to-insight by 50% and supporting 20+ technical indicators for 3k+ premium users."
+      "Engineered **real-time cryptocurrency analytics terminal** displaying live market data, news, alerts, arbitrage, portfolio, and sentiment insights for thousands of active users.",
+      "Optimized data rendering and API request flows, cutting **dashboard load times by 40%** and improving UI responsiveness under high data volume using web workers.",
+      "Integrated TradingView charting library and Elasticsearch-powered search, reducing **time-to-insight by 50%** and supporting **20+ technical indicators** for **3k+ premium users**."
     ],
   },
   {
@@ -75,9 +75,9 @@ const experienceSteps: ExperienceStep[] = [
     // status: { text: "Ongoing · Personal", tone: "accent" },
     stack: ["JavaScript", "jQuery", "HTML", "CSS", "Bootstrap"],
     description: [
-      "Built interactive e-learning modules using HTML, CSS, jQuery, and JavaScript.",
-      "Maintained and enhanced online educational content for better user experience.",
-      "Developed cross-browser and cross-platform compatible solutions."
+      "Built **interactive e-learning modules** using HTML, CSS, jQuery, and JavaScript.",
+      "Maintained and enhanced **online educational content** for better user experience.",
+      "Developed **cross-browser and cross-platform compatible solutions**."
     ],
   },
 ]
