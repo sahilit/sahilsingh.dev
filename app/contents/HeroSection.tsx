@@ -5,6 +5,12 @@ import Image from "next/image"
 import { profileLinks } from "../constants/profile"
 import { Section } from "../components/Section"
 
+const results = [
+  { value: '5× productivity', label: 'with AI workflows at Circle' },
+  { value: '4 apps in 6 months', label: 'Founding engineer, led a team of 3' },
+  { value: '92% → 99%+', label: 'transaction success at Leap Wallet' },
+]
+
 export const HeroSection = () => {
   const connectAction = { label: "Let's connect", href: profileLinks.linkedin }
   const focusRing = 'focus-visible:ring-ring/60 focus-visible:border-ring outline-none focus-visible:ring-[3px]'
@@ -24,17 +30,29 @@ export const HeroSection = () => {
         </span>
 
         <div className='grid grid-cols-1 gap-5 sm:grid-cols-[minmax(0,1fr)_18rem] sm:items-center sm:gap-x-8 sm:gap-y-6 lg:grid-cols-[minmax(0,1fr)_21rem]'>
-          <div className='w-36 sm:col-start-2 sm:row-span-2 sm:row-start-2 sm:-mb-12 sm:w-full sm:self-end'>
+          <div className='flex items-center gap-4 sm:col-start-2 sm:row-span-2 sm:row-start-2 sm:-mb-12 sm:block sm:w-full sm:self-end'>
             <Image
               src='/sahil-profile.png'
               alt='Sahil Singh'
               width={600}
               height={549}
               sizes='(min-width: 1024px) 336px, (min-width: 640px) 288px, 144px'
-              className='block h-auto w-full'
+              className='-mx-[10px] block h-auto w-32 shrink-0 sm:mx-0 sm:w-full'
             />
+            <div className='min-w-0 flex-1 sm:hidden'>
+              <div className='mobile-results-window' aria-hidden='true'>
+                <div className='mobile-results-track'>
+                  {[...results, results[0]].map(({ value, label }, index) => (
+                    <div key={`${value}-${index}`} className='mobile-result'>
+                      <p className='text-lg font-semibold leading-tight tracking-tight text-neutral-100'>{value}</p>
+                      <p className='mt-1 text-sm leading-snug text-neutral-400'>{label}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
-          <h1 className='text-4xl font-semibold leading-[1.08] sm:col-span-2 sm:row-start-1 sm:text-5xl lg:text-5xl'>
+          <h1 className='text-3xl font-semibold leading-[1.08] sm:col-span-2 sm:row-start-1 sm:text-5xl lg:text-5xl'>
             Frontend and mobile engineer building reliable products at scale.
           </h1>
           <p className='text-xl leading-relaxed text-muted sm:col-start-1 sm:row-start-2'>
@@ -68,12 +86,8 @@ export const HeroSection = () => {
         </div>
         </div>
       </div>
-      <dl aria-label='Selected results' className='grid gap-5 border-t border-white/15 pt-7 sm:grid-cols-3 sm:gap-6'>
-        {[
-          { value: '5× productivity', label: 'with AI workflows at Circle' },
-          { value: '4 apps in 6 months', label: 'Founding engineer, led a team of 3' },
-          { value: '92% → 99%+', label: 'transaction success at Leap Wallet' },
-        ].map(({ value, label }) => (
+      <dl aria-label='Selected results' className='sr-only sm:not-sr-only sm:grid sm:grid-cols-3 sm:gap-6 sm:border-t sm:border-white/15 sm:pt-7'>
+        {results.map(({ value, label }) => (
           <div key={value}>
             <dt className='text-sm text-neutral-400'>{label}</dt>
             <dd className='mt-1 text-2xl font-semibold tracking-tight text-neutral-100 sm:text-3xl'>{value}</dd>

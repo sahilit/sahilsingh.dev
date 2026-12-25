@@ -15,7 +15,7 @@ export const projects = [
       "Wrote detailed documentation to provide agents with context about the codebase and team practices.",
     ],
     outcome: "These workflows increased my productivity by **5×** and supported more consistent code and review practices throughout development.",
-    icon: "activity",
+    icon: "ai",
     color: "#C3E41D",
   },
   {
@@ -37,7 +37,7 @@ export const projects = [
       "Integrated a **multi-vendor payment system** with **flexible checkout and EMI options**, expanding the conversion funnel and improving **payment success rates by 25%**.",
     ],
     outcome: "The apps supported **800,000–1 million users** and helped teams and customers navigate the journey from scheduling through ongoing care.",
-    icon: "activity",
+    icon: "care",
     color: "#C3E41D",
   },
   {
@@ -57,7 +57,7 @@ export const projects = [
       "Introduced an **in-app rating prompt** after users completed a certain number of transactions, contributing to improved app ratings.",
     ],
     outcome: "Transaction success increased from **92% to over 99%**, creating a more dependable experience and helping build user trust.",
-    icon: "activity",
+    icon: "reliability",
     color: "#C3E41D",
   },
   {
@@ -97,7 +97,7 @@ export const projects = [
       "Reduced the release process's dependence on a developer manually handling each deployment, allowing the team to focus on feature development and fixes.",
     ],
     outcome: "The automated workflow shortened release preparation, accelerated QA feedback, and helped the team deliver fixes sooner across its mobile apps.",
-    icon: "activity",
+    icon: "deployment",
     color: "#C3E41D",
   },
   {

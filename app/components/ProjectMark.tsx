@@ -1,8 +1,11 @@
-import { Activity, Layers3, ChartNoAxesCombined } from "lucide-react";
+import { ChartNoAxesCombined, HeartPulse, Layers3, Rocket, ShieldCheck, Sparkles } from "lucide-react";
 import { projects } from "../constants/projects";
 
 const icons = {
-  activity: Activity,
+  ai: Sparkles,
+  care: HeartPulse,
+  reliability: ShieldCheck,
+  deployment: Rocket,
   layers: Layers3,
   chart: ChartNoAxesCombined,
 };

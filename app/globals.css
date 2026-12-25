@@ -39,6 +39,26 @@ body {
   font-size: clamp(1.2rem, 6vw, 1.75rem);
 }
 
+.mobile-results-window {
+  height: 5.5rem;
+  overflow: hidden;
+}
+
+.mobile-result {
+  height: 5.5rem;
+}
+
+.mobile-results-track {
+  animation: mobile-results 16.5s ease-in-out infinite;
+}
+
+@keyframes mobile-results {
+  0%, 30.303% { transform: translateY(0); }
+  33.333%, 63.636% { transform: translateY(-5.5rem); }
+  66.667%, 96.97% { transform: translateY(-11rem); }
+  100% { transform: translateY(-16.5rem); }
+}
+
 section[id] {
   scroll-margin-top: 5rem;
 }
@@ -67,4 +87,8 @@ section[id] {
 
 @media (prefers-reduced-motion: reduce) {
   .page-reveal { animation: none; }
+  .mobile-results-window { height: auto; overflow: visible; }
+  .mobile-results-track { animation: none; }
+  .mobile-result { height: auto; margin-bottom: 0.75rem; }
+  .mobile-result:last-child { display: none; }
 }
