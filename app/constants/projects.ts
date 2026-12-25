@@ -6,6 +6,8 @@ export const projects = [
     period: "Jul 2023 — Mar 2026",
     duration: "2 years 9 months",
     stack: ["React Native", "Mobile", "Browser extension", "End-to-end testing"],
+    highlight: "92% → 99%+",
+    highlightContext: "transaction success at Leap Wallet",
     achievement: "Brought multi-chain portfolios together and improved transaction success from 92% to over 99%",
     description: "Leap Wallet helps users manage assets and interact with multiple blockchain ecosystems across mobile and browser extensions. My work focused on making everyday wallet journeys clearer, more reliable, and easier to ship across platforms.",
     contributions: [
@@ -24,6 +26,8 @@ export const projects = [
     period: "Aug 2020 — Jun 2023",
     duration: "2 years 11 months",
     stack: ["React", "React Native", "Fastlane", "CI/CD"],
+    highlight: "4 apps in 6 months",
+    highlightContext: "delivered at makeO",
     achievement: "Led delivery of four production apps and improved payment success by approximately 25%",
     description: "At makeO, I worked on web and mobile experiences for toothsi and skinnsi. The work covered application delivery, checkout, release automation, and adapting the product for a new market.",
     contributions: [
@@ -42,6 +46,8 @@ export const projects = [
     period: "Nov 2018 — Aug 2020",
     duration: "1 year 10 months",
     stack: ["React", "TypeScript", "TradingView", "Elasticsearch", "Web Workers"],
+    highlight: "40% faster",
+    highlightContext: "dashboard load time at CryptoControl",
     achievement: "Built a real-time analytics experience and cut dashboard load times by 40%",
     description: "CryptoControl's analytics terminal brought market data, news, alerts, arbitrage, portfolios, and sentiment into one real-time interface for active cryptocurrency users.",
     contributions: [
@@ -59,6 +65,8 @@ export const projects = [
     period: "Apr 2026 — Sep 2026",
     duration: "6 months",
     stack: ["React", "Next.js", "Developer tools", "Payments"],
+    highlight: "Payments & developer tools",
+    highlightContext: "frontend experiences at Circle",
     achievement: "Contributed to frontend experiences for payments, dashboards, and developer tools",
     description: "At Circle, I contributed to responsive interfaces supporting payment workflows and the tools customers and internal teams use to work with Circle's products.",
     contributions: [

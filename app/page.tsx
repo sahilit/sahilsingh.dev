@@ -50,9 +50,9 @@ export default function Home() {
         <IntroSection introComplete={introComplete} onIntroComplete={completeIntro} />
         <div className={introComplete ? "page-reveal sm:pb-24" : "sm:pb-24"}>
           <HeroSection />
-          <AboutSection />
           <ProjectsSection />
           <WorkExperience />
+          <AboutSection />
           <CredentialsSection />
           <TestimonialsSection />
         </div>

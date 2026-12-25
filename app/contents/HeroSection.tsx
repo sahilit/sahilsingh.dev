@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react"
-import Image from "next/image"
 import { AnimatePresence, motion, useReducedMotion } from "motion/react"
 import { ArrowRightIcon } from "lucide-react"
 import classNames from "classnames"
@@ -50,14 +49,13 @@ const GreetingWord = ({ greetings, intervalMs = 2200 }: { greetings: string[]; i
 export const HeroSection = () => {
   const greetings = ['Hello', 'नमस्ते', '你好', 'Ciao']
   const name = 'Sahil'
-  const role = 'Frontend Engineer | Mobile Architect'
   const connectAction = { label: "Let's connect", href: profileLinks.linkedin }
   const focusRing = 'focus-visible:ring-ring/60 focus-visible:border-ring outline-none focus-visible:ring-[3px]'
 
   return (
     <Section
       className='flex min-h-screen items-center pt-20 pb-10 sm:pb-24'
-      contentClassName='grid items-center gap-8 py-6 sm:gap-10 sm:py-10 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]'
+      contentClassName='space-y-10 py-6 sm:space-y-12 sm:py-10'
     >
       <div className='space-y-6'>
         <span className='bg-card text-primary border-border inline-flex h-6.5 w-fit items-center gap-1 rounded-full border px-2 text-xs font-medium'>
@@ -65,24 +63,30 @@ export const HeroSection = () => {
             <span className='bg-green-500/80 absolute -inset-0.5 rounded-full opacity-75 motion-safe:animate-[ping_1.8s_cubic-bezier(0,0,0.2,1)_infinite]' />
             <span className='bg-green-500 relative inline-flex size-1.5 rounded-full' />
           </span>
-          Available
+          Available for new opportunities
         </span>
 
-        <h1 className='mb-2 text-4xl font-semibold tracking-tight sm:text-5xl lg:text-[64px] lg:font-bold'>
-          <GreetingWord greetings={greetings} />I am {name} 👋🏻
+        {/* <p className='text-2xl font-semibold text-neutral-300 sm:text-3xl'>
+          <GreetingWord greetings={greetings} />I’m {name} 👋🏻
+        </p> */}
+
+        <h1 className='text-4xl font-semibold leading-[1.08] sm:text-5xl lg:text-5xl'>
+          Frontend and mobile engineer building reliable products at scale.
         </h1>
 
-        <p className='text-muted-foreground text-xl font-medium sm:text-2xl lg:text-3xl'>{role}</p>
-
-        <p className='text-lg leading-relaxed text-muted'>
-          Senior frontend engineer with 9+ years of experience building web and mobile
-          products in fintech, Web3, healthcare, and EdTech. I work with React,
-          React Native, TypeScript, and Next.js, lead frontend teams, design
-          scalable shared architecture, and create AI workflows, reusable skills,
-          and agents to support software development.
+        <p className='text-xl leading-relaxed text-muted'>
+          I bring 9+ years of experience in React and React Native, from payment
+          flows and digital wallets to real-time analytics. I also lead frontend
+          teams and build AI-assisted development workflows.
         </p>
 
-        <div className='flex items-center gap-2.5 pt-2'>
+        <div className='flex flex-wrap items-center gap-3 pt-2'>
+          <a href='#projects' className='group inline-flex h-11 items-center justify-center gap-2.5 rounded-full border border-brand bg-transparent pr-5 pl-5 text-base font-semibold text-brand transition-[padding,background-color] duration-300 hover:bg-brand/10 hover:pl-3 focus-visible:pl-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand'>
+            <span className='relative flex size-2.5 items-center justify-center overflow-hidden rounded-full bg-brand transition-all duration-300 group-hover:size-6.5 group-focus-visible:size-6.5'>
+              <ArrowRightIcon aria-hidden='true' className='absolute size-4.5 -translate-x-3 text-neutral-950 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100' />
+            </span>
+            View my work
+          </a>
           <a
             href={connectAction.href}
             className={classNames(
@@ -100,21 +104,18 @@ export const HeroSection = () => {
           </a>
         </div>
       </div>
-      <div className='relative isolate overflow-hidden rounded-2xl bg-neutral-950'>
-        <Image
-          src='/sahil-profile.png'
-          alt='Sahil Singh'
-          width={600}
-          height={549}
-          loading="eager"
-          sizes='(min-width: 1024px) 384px, (min-width: 640px) calc(100vw - 48px), calc(100vw - 32px)'
-          className='block h-auto w-full contrast-105 saturate-75 bg-black'
-        />
-        <div
-          aria-hidden='true'
-          className='pointer-events-none absolute inset-0 bg-gradient-to-t from-brand/20 via-transparent to-black/10 mix-blend-screen'
-        />
-      </div>
+      <dl aria-label='Selected results' className='grid gap-5 border-t border-white/15 pt-7 sm:grid-cols-3 sm:gap-6'>
+        {[
+          { value: '92% → 99%+', label: 'transaction success at Leap Wallet' },
+          { value: '4 apps in 6 months', label: 'delivered at makeO' },
+          { value: '40% faster', label: 'dashboard load time at CryptoControl' },
+        ].map(({ value, label }) => (
+          <div key={value}>
+            <dt className='text-sm text-neutral-400'>{label}</dt>
+            <dd className='mt-1 text-2xl font-semibold tracking-tight text-neutral-100 sm:text-3xl'>{value}</dd>
+          </div>
+        ))}
+      </dl>
     </Section>
   )
 }

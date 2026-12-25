@@ -7,8 +7,8 @@ import { ArrowUpRight } from "lucide-react";
 export const ProjectsSection = () => (
   <Section
     id="projects"
-    title="Featured works"
-    eyebrow="These are ones that taught me the most"
+    title="Selected projects"
+    eyebrow="Work with measurable impact"
   >
     <div className="grid gap-4 md:grid-cols-2">
       {projects.map(project => (
@@ -25,7 +25,11 @@ export const ProjectsSection = () => (
             </div>
             <ArrowUpRight size={20} className="text-neutral-400 group-hover:text-brand" aria-hidden="true" />
           </div>
-          <p className="mt-5 text-sm leading-relaxed text-neutral-300">{project.achievement}</p>
+          <div className="mt-6 border-t border-white/10 pt-5">
+            <p className="text-2xl font-semibold tracking-tight text-brand sm:text-3xl">{project.highlight}</p>
+            <p className="mt-1 text-sm text-neutral-400">{project.highlightContext}</p>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-300">{project.achievement}</p>
+          </div>
           <div className="mt-4 flex flex-wrap gap-2">
             {project.stack.slice(0, 3).map(item => (
               <span key={item} className="rounded-full bg-white/10 px-3 py-1 text-xs text-neutral-300">{item}</span>

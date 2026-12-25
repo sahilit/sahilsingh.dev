@@ -14,13 +14,9 @@ const experienceSteps: ExperienceStep[] = [
     stack: ["AI workflows", "AI agents", "Reusable skills", "React", "Next.js", "Tailwind", "Zustand"],
     description: [
       "Created AI workflows, reusable skills, and agents to support frontend development.",
-      "Build and maintain responsive frontend components for dashboards, developer tools, and payment workflows.",
-      "Collaborate with Product and Design to implement user interfaces for core payment experiences such as transfers, balances, and transactions.",
-      "Contribute to sample applications and developer tools that help customers integrate with Circle's APls.",
-      "Support the development of internal tools used by operations and customer support teams.",
-      "Participate in code reviews and incorporate feedback to improve code quality and consistency.",
-      "Debug and resolve frontend issues, ensuring a smooth and reliable user experience.",
-      "Learn and apply best practices in frontend development, performance optimization, and usability"
+      "Built responsive interfaces for dashboards, developer tools, and payment workflows, including transfers, balances, and transactions.",
+      "Contributed sample applications and developer tools for Circle API integrations, alongside internal tools for operations and customer support.",
+      "Reviewed code and resolved frontend issues with attention to usability, performance, and reliability."
     ],
   },
   {
@@ -32,17 +28,11 @@ const experienceSteps: ExperienceStep[] = [
     location: "Remote, India",
     stack: ["AI workflows", "AI agents", "Reusable skills", "Extension", "Expo", "Zustand", "Tailwind", "React", "React Native"],
     description: [
-      "Created AI workflows, reusable skills, and agents for fintech and Web3 wallet development.",
-      "Integrated Aggregated View across mobile, increasing user engagement by 20%.",
-      "Rolled out Compass V2 and Leap V2 with redesigned modules, introducing scalable architecture.",
       "Increased transaction success from 92% to over 99% by implementing safeguards.",
-      "Built in-app rating and feedback trigger, improving user ratings across platforms.",
-      "Integrated E2E mobile testing tool, increasing test coverage to 85%.",
-      "Implemented Watch Wallet feature, driving a 10% increase in daily active users.",
-      "Redesigned critical user flows to improve transaction success rates.",
-      "Deployed OTA updates via CodePush by reducing package size by 50%, cutting update time from 2 minutes to 30 seconds, and reducing production fix turnaround by 80%.",
-      "Built Custom Chains flow to deliver new chains over the air, cutting release cycles by 80% and accelerating go-to-market for new chain campaigns.",
-      "Implemented cross-platform Airdrops feature in extension and mobile apps, reducing user friction in campaign participation and improving adoption"
+      "Integrated an aggregated mobile portfolio, increasing user engagement by 20%.",
+      "Integrated end-to-end mobile testing, increasing coverage to 85% of critical journeys.",
+      "Reduced over-the-air update time from two minutes to 30 seconds and production fix turnaround by 80%.",
+      "Built a custom chains flow that cut release cycles by 80%."
     ],
   },
   {
@@ -54,12 +44,10 @@ const experienceSteps: ExperienceStep[] = [
     location: "Remote, India",
     stack: ["Next.js", "Material Design", "React", "React Native", "Redux", "TypeScript"],
     description: [
-      "Integrated multi-vendor payment systems to support flexible checkout flows and EMI options, expanding the conversion funnel, and improving payment success rates by ~25%",
-      "Implemented Fastlane CI/CD pipelines, reducing mobile build + deploy time from 1.5 hours to 10 minutes, enabling same-day hotfixes and 2x faster QA iteration cycles",
-      "Delivered the Dubai market rollout in one week by adding multi-language and currency support to CMS and landing pages.",
-      "Led a team of 3 frontend engineers to deliver 4 production apps within 6 months, achieving 60% code reuse and <2s load times through a shared component library and performance-first practices.",
-      "Collaborated with cross-functional teams, including product managers and designers, to gather requirements and translate them into functional software applications.",
-      "Conducted code reviews and mentored junior developers, fostering a culture of continuous learning and growth within the team."
+      "Led three frontend engineers delivering four production apps in six months, achieving 60% code reuse and load times under two seconds.",
+      "Integrated multiple payment providers and EMI options, improving payment success rates by approximately 25%.",
+      "Built Fastlane CI/CD pipelines that reduced mobile build and deployment time from 90 minutes to 10 minutes.",
+      "Helped deliver the Dubai rollout in one week by adding language and currency support to the CMS and landing pages."
     ],
   },
   {
@@ -67,7 +55,7 @@ const experienceSteps: ExperienceStep[] = [
     logo: "/logo/cryptocontrol.jpeg",
     company: "CryptoControl",
     role: "Frontend Engineer",
-    period: "11/2018 - 07/2020, 1 years 9 months",
+    period: "11/2018 - 07/2020, 1 year 9 months",
     location: "Mumbai, India",
     // status: { text: "Ongoing · Personal", tone: "accent" },
     stack: ["React", "React Native", "Redux", "TypeScript", "Electron", "Ionic"],
@@ -82,7 +70,7 @@ const experienceSteps: ExperienceStep[] = [
     logo: "/logo/efurtherance.jpeg",
     company: "Efurtherance",
     role: "Web Developer",
-    period: "09/2017 - 09/2018, 1 years 1 months",
+    period: "09/2017 - 09/2018, 1 year 1 month",
     location: "Mumbai, India",
     // status: { text: "Ongoing · Personal", tone: "accent" },
     stack: ["JavaScript", "jQuery", "HTML", "CSS", "Bootstrap"],
@@ -99,7 +87,7 @@ export const WorkExperience = () => {
     <Section
       className="py-8 text-neutral-100 sm:py-16 lg:py-24"
       title={"Experience"} 
-      eyebrow={"Where I’m good and where I learned from"}
+      eyebrow={"Experience building products and teams"}
     >
       <TimelineAnimate
         data={experienceSteps.map(({ id, ...step }) => ({

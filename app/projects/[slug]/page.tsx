@@ -35,7 +35,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       <Header introComplete homeHref="/#top" />
       <main className="mx-auto w-full max-w-[1024px] px-4 pb-28 pt-28 sm:px-6 lg:px-8">
         <Link href="/#projects" className="mb-10 inline-flex items-center gap-2 text-sm text-neutral-400 hover:text-brand focus-visible:outline-2 focus-visible:outline-brand">
-          <ArrowLeft size={16} aria-hidden="true" /> Featured works
+          <ArrowLeft size={16} aria-hidden="true" /> Selected projects
         </Link>
         <article>
           <div className="flex items-center gap-4 sm:gap-5">
@@ -60,14 +60,15 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             </div>
             <div className="flex items-start gap-4">
               <dt className="w-8 shrink-0 text-center text-xl" aria-label="Highlight">📣</dt>
-              <dd className="text-lg font-medium sm:text-2xl">{project.achievement}</dd>
+              <dd><span className="block text-2xl font-semibold tracking-tight text-brand sm:text-3xl">{project.highlight}</span><span className="mt-1 block text-sm text-neutral-400">{project.highlightContext}</span></dd>
             </div>
           </dl>
-          <p className="mt-5 text-base leading-relaxed text-neutral-400 sm:pl-12 sm:text-xl sm:leading-relaxed">
+          <h2 className="mt-10 text-xl font-semibold text-brand sm:pl-12 sm:text-2xl">The work</h2>
+          <p className="mt-4 text-base leading-relaxed text-neutral-400 sm:pl-12 sm:text-xl sm:leading-relaxed">
             {project.description}
           </p>
           <div className="mt-10 sm:pl-12">
-            <h2 className="text-xl font-semibold text-brand sm:text-2xl">What I worked on</h2>
+            <h2 className="text-xl font-semibold text-brand sm:text-2xl">My contribution</h2>
             <ul className="mt-5 space-y-4 text-base leading-relaxed text-neutral-300 sm:text-lg">
               {project.contributions.map(contribution => (
                 <li key={contribution} className="flex gap-3">

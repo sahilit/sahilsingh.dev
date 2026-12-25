@@ -29,17 +29,6 @@ export const IntroSection = ({
     let active = true;
     let timer: number | undefined;
     const animations: Animation[] = [];
-    const duration = 1300;
-    let generation = 0;
-
-    const watchLanding = () => {
-      const currentGeneration = ++generation;
-      Promise.all(animations.map(animation => animation.finished))
-        .then(() => {
-          if (active && currentGeneration === generation) onIntroComplete();
-        })
-        .catch(() => {});
-    };
 
     const fromRect = (from: DOMRect, to: DOMRect) =>
       `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})`;
@@ -52,16 +41,14 @@ export const IntroSection = ({
         target.style.visibility = "visible";
         animations.push(target.animate(
           [{ transform: fromRect(sourceRects[index], targetRects[index]) }, { transform: "none" }],
-          { duration, easing: "cubic-bezier(0.65, 0, 0.2, 1)", fill: "both" },
+          { duration: 1300, easing: "cubic-bezier(0.65, 0, 0.2, 1)", fill: "both" },
         ));
       });
       name.style.opacity = "0";
-      watchLanding();
+      animations[animations.length - 1].onfinish = onIntroComplete;
     };
 
     const resize = () => {
-      if (!animations.length) return;
-      ++generation;
       animations.forEach((animation, index) => {
         if (animation.playState === "finished") return;
         const target = targets[index];
@@ -69,7 +56,7 @@ export const IntroSection = ({
         const elapsed = Number(animation.currentTime ?? 0);
         const effect = animation.effect as KeyframeEffect;
         const currentDuration = Number(effect.getTiming().duration);
-        animation.currentTime = currentDuration;
+        effect.setKeyframes([{ transform: "none" }, { transform: "none" }]);
         const destination = target.getBoundingClientRect();
         effect.setKeyframes([
           { transform: fromRect(current, destination) },
@@ -78,7 +65,6 @@ export const IntroSection = ({
         effect.updateTiming({ duration: Math.max(1, currentDuration - elapsed) });
         animation.currentTime = 0;
       });
-      watchLanding();
     };
 
     document.fonts.ready.then(() => {
