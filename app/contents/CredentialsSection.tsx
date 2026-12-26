@@ -38,7 +38,7 @@ export const CredentialsSection = () => (
         <GraduationCap className="shrink-0 text-brand" aria-hidden="true" />
         <div>
           <h3 className="text-xl font-semibold">Bachelor of Science in Information Technology</h3>
-          <p className="mt-1 text-neutral-300">Sathaye College, Mumbai</p>
+          <p className="mt-1 text-neutral-300">Sathaye College, Mumbai University</p>
           <p className="mt-1 text-sm text-neutral-400">2014 – 2017</p>
         </div>
       </div>

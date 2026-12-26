@@ -20,9 +20,12 @@ export const ProjectsSection = () => (
           <div className="flex items-center gap-4">
             <ProjectMark project={project} />
             <div className="min-w-0 flex-1">
-              <h3 className="text-xl font-semibold leading-snug tracking-tight text-brand">
-                {project.highlight} <span className="text-neutral-100">{project.highlightContext}</span>
+              <h3 className="text-sm font-medium leading-snug text-neutral-300">
+                {project.company} · {project.cardTitle}
               </h3>
+              <p className="mt-1 text-xl font-semibold leading-snug tracking-tight text-brand">
+                {project.highlight} <span className="text-neutral-100">{project.highlightContext}</span>
+              </p>
             </div>
             <ArrowUpRight size={20} className="text-neutral-400 group-hover:text-brand" aria-hidden="true" />
           </div>

@@ -2,6 +2,8 @@ export const projects = [
   {
     slug: "circle-payments",
     name: "Build AI workflows for frontend delivery",
+    company: "Circle",
+    cardTitle: "AI workflows for frontend delivery",
     stack: ["AI agents", "Reusable skills", "React", "Next.js"],
     highlight: "5× productivity",
     highlightContext: "with AI-assisted workflows",
@@ -21,10 +23,12 @@ export const projects = [
   {
     slug: "makeo",
     name: "Build a connected aligner care experience",
+    company: "MakeO (Toothsi)",
+    cardTitle: "Connected aligner care",
     stack: ["React", "React Native", "Scheduling"],
     highlight: "4 production-ready apps",
     highlightContext: "delivered in 6 months",
-    achievement: "Founding engineer, led a team of 3 to build apps used by 800K–1M users.",
+    achievement: "As a founding engineer, led a team of three to build apps used by 800K–1M users.",
     description: "A connected set of web and mobile tools for appointment scheduling, order operations, and aligner care.",
     overview: "At MakeO (Toothsi), the aligner care journey involved customers, orthodontists, and operations teams across appointments, order fulfilment, and ongoing treatment. As a founding engineer, I helped build the connected web and mobile experiences supporting that journey.",
     contributions: [
@@ -43,6 +47,8 @@ export const projects = [
   {
     slug: "leap-transaction-reliability",
     name: "Improve transaction reliability at Leap Wallet",
+    company: "Leap Wallet",
+    cardTitle: "Transaction reliability",
     stack: ["React Native", "Transactions", "Multi-chain"],
     highlight: "Over 99%",
     highlightContext: "transaction success, up from 92%",
@@ -63,9 +69,11 @@ export const projects = [
   {
     slug: "leap-wallet",
     name: "Launch new chains without app updates",
+    company: "Leap Wallet",
+    cardTitle: "New chain launches",
     stack: ["React Native", "Browser extension", "Over-the-air updates"],
     highlight: "80% shorter",
-    highlightContext: "new chain launch release cycles",
+    highlightContext: "new-chain launch cycles",
     achievement: "Enabled non-developers to launch chains over the air after testing them internally.",
     description: "A custom chain flow that made new chains available in the wallet and extension as soon as they went live.",
     overview: "At Leap Wallet, supporting a new chain involved integrating its protocol and version across multiple platforms, preparing a new release, and waiting for users to update. I worked on a consistent approach to chain integration that made launches faster while supporting the app, extension, and dashboard.",
@@ -83,6 +91,8 @@ export const projects = [
   {
     slug: "makeo-app-deployment",
     name: "Automate mobile app releases at MakeO",
+    company: "MakeO (Toothsi)",
+    cardTitle: "Mobile app release automation",
     stack: ["Fastlane", "GitHub Actions", "React Native", "iOS", "Android"],
     highlight: "90 min to 10 min",
     highlightContext: "mobile build and deployment",
@@ -103,6 +113,8 @@ export const projects = [
   {
     slug: "cryptocontrol",
     name: "Bring real-time crypto analytics to desktop and mobile",
+    company: "CryptoControl",
+    cardTitle: "Real-time crypto analytics",
     stack: ["React", "Electron", "React Native", "Web Workers"],
     highlight: "40% faster",
     highlightContext: "dashboard load times",

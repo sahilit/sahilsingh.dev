@@ -13,6 +13,7 @@ import { ContactSection } from "./contents/ContactSection";
 import { Footer } from "./components/Footer";
 import { profileLinks } from "./constants/profile";
 import { siteUrl } from "./constants/site";
+import { Analytics } from "@vercel/analytics/next"
 
 import { useThemeStore } from "./store/theme";
 
@@ -36,6 +37,7 @@ export default function Home() {
         color: isDark ? "hsl(0 0% 100%)" : "hsl(0 0% 10%)",
       }}
     > 
+      <Analytics />
       <Header introComplete={introComplete} />
       <main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({

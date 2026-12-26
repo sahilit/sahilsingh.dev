@@ -46,7 +46,7 @@ const experienceSteps: ExperienceStep[] = [
     description: [
       "Led a team of three frontend engineers to deliver **four production-ready apps in six months**, used by **800K–1M users**, with **60% code reuse** and **load times under two seconds**.",
       "Integrated multiple payment providers and EMI options, improving **payment success rates by approximately 25%**.",
-      "Built Fastlane CI/CD pipelines that reduced mobile build and deployment time **from 90 minutes to 10 minutes**.",
+      "Built CI/CD pipelines with Fastlane and GitHub Actions that reduced mobile build and deployment time **from 90 minutes to 10 minutes**.",
       "Helped deliver the **Dubai rollout in one week** by adding language and currency support to the CMS and landing pages."
     ],
   },
@@ -60,8 +60,8 @@ const experienceSteps: ExperienceStep[] = [
     // status: { text: "Ongoing · Personal", tone: "accent" },
     stack: ["React", "React Native", "Redux", "TypeScript", "Electron", "Ionic"],
     description: [
-      "Engineered **real-time cryptocurrency analytics terminal** displaying live market data, news, alerts, arbitrage, portfolio, and sentiment insights for thousands of active users.",
-      "Optimized data rendering and API request flows, cutting **dashboard load times by 40%** and improving UI responsiveness under high data volume using web workers.",
+      "Engineered **a real-time cryptocurrency analytics terminal** displaying live market data, news, alerts, arbitrage, portfolio, and sentiment insights for thousands of active users.",
+      "Optimized rendering and API requests, cutting **dashboard load times by 40%** and using Web Workers to improve responsiveness with high data volumes.",
       "Integrated TradingView charting library and Elasticsearch-powered search, reducing **time-to-insight by 50%** and supporting **20+ technical indicators** for **3k+ premium users**."
     ],
   },
@@ -77,7 +77,7 @@ const experienceSteps: ExperienceStep[] = [
     description: [
       "Built **interactive e-learning modules** using HTML, CSS, jQuery, and JavaScript.",
       "Maintained and enhanced **online educational content** for better user experience.",
-      "Developed **cross-browser and cross-platform compatible solutions**."
+      "Developed solutions compatible with multiple browsers and platforms."
     ],
   },
 ]
