@@ -25,9 +25,9 @@ export const metadata: Metadata = {
     title: siteTitle,
     description: siteDescription,
     url: "/",
-    images: [{ url: "/sahil-profile.png", width: 600, height: 549, alt: "Sahil Singh" }],
+    images: [{ url: "/social/home", width: 1200, height: 630, alt: "Sahil Singh, senior frontend and mobile engineer" }],
   },
-  twitter: { card: "summary", title: siteTitle, description: siteDescription, images: ["/sahil-profile.png"] },
+  twitter: { card: "summary_large_image", title: siteTitle, description: siteDescription, images: ["/social/home"] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

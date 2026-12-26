@@ -22,14 +22,15 @@ export const generateStaticParams = () => projects.map(({ slug }) => ({ slug }))
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
   const project = getProject((await params).slug);
   if (!project) return { title: "Project not found | Sahil Singh" };
-  const title = `${project.name} | Sahil Singh`;
+  const title = `${project.company}: ${project.cardTitle} | Sahil Singh`;
   const url = `/projects/${project.slug}`;
+  const image = `/social/${project.slug}`;
   return {
     title,
     description: project.description,
     alternates: { canonical: url },
-    openGraph: { type: "website", siteName: "Sahil Singh", title, description: project.description, url, images: [{ url: "/sahil-profile.png", width: 600, height: 549, alt: "Sahil Singh" }] },
-    twitter: { card: "summary", title, description: project.description, images: ["/sahil-profile.png"] },
+    openGraph: { type: "website", siteName: "Sahil Singh", title, description: project.description, url, images: [{ url: image, width: 1200, height: 630, alt: `${project.company}: ${project.cardTitle} case study by Sahil Singh` }] },
+    twitter: { card: "summary_large_image", title, description: project.description, images: [image] },
   };
 }
 
@@ -65,13 +66,22 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             </div>
           </dl>
           <div className="mt-10 space-y-8 sm:pl-12">
-            <p className="text-base leading-relaxed text-neutral-300 sm:text-lg">{project.overview}</p>
-            <ul className="list-disc space-y-3 pl-5 text-base leading-relaxed text-neutral-300 marker:text-brand sm:text-lg">
-              {project.contributions.map(contribution => (
-                <li key={contribution} className="pl-1">{highlightText(contribution)}</li>
-              ))}
-            </ul>
-            <p className="text-base leading-relaxed text-neutral-300 sm:text-lg">{highlightText(project.outcome)}</p>
+            <section className="space-y-3">
+              <h2 className="text-xl font-semibold text-neutral-100">The challenge</h2>
+              <p className="text-base leading-relaxed text-neutral-300 sm:text-lg">{project.overview}</p>
+            </section>
+            <section className="space-y-3">
+              <h2 className="text-xl font-semibold text-neutral-100">My approach</h2>
+              <ul className="list-disc space-y-3 pl-5 text-base leading-relaxed text-neutral-300 marker:text-brand sm:text-lg">
+                {project.contributions.map(contribution => (
+                  <li key={contribution} className="pl-1">{highlightText(contribution)}</li>
+                ))}
+              </ul>
+            </section>
+            <section className="space-y-3">
+              <h2 className="text-xl font-semibold text-neutral-100">The outcome</h2>
+              <p className="text-base leading-relaxed text-neutral-300 sm:text-lg">{highlightText(project.outcome)}</p>
+            </section>
           </div>
         </article>
         <div className="mt-16 border-t border-white/10 pt-6">

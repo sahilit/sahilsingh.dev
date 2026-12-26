@@ -5,9 +5,9 @@ import Image from "next/image"
 import { Section } from "../components/Section"
 
 const results = [
-  { value: '5× productivity', label: 'with AI workflows at Circle' },
+  { value: '5× productivity', label: 'With AI workflows at Circle' },
   { value: '4 apps in 6 months', label: 'Founding engineer, led a team of 3' },
-  { value: '92% → 99%+', label: 'transaction success at Leap Wallet' },
+  { value: '92% → 99%+', label: 'Transaction success at Leap Wallet' },
 ]
 
 export const HeroSection = () => {

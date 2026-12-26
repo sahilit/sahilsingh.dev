@@ -25,14 +25,14 @@ export const Section = ({
         {(title || eyebrow) && (
           <div className="space-y-2">
             {title && (
-              <p className={`text-lg font-medium italic sm:text-xl ${titleClassName}`}>
+              <h2 className={`text-lg font-medium italic sm:text-xl ${titleClassName}`}>
                 {"// "}{title}
-              </p>
+              </h2>
             )}
             {eyebrow && (
-              <h2 className="text-2xl font-semibold sm:text-3xl lg:text-4xl">
+              <p className="text-2xl font-semibold sm:text-3xl lg:text-4xl">
                 {eyebrow}
-              </h2>
+              </p>
             )}
           </div>
         )}

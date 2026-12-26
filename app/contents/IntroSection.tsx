@@ -10,7 +10,7 @@ export const IntroSection = ({
   introComplete: boolean;
   onIntroComplete: () => void;
 }) => {
-  const nameRef = useRef<HTMLHeadingElement>(null);
+  const nameRef = useRef<HTMLDivElement>(null);
 
   useLayoutEffect(() => {
     const name = nameRef.current;
@@ -84,10 +84,9 @@ export const IntroSection = ({
   }, [introComplete, onIntroComplete]);
 
   return (
-    <div className={introComplete ? "hidden" : "intro-screen fixed inset-0 z-[60] flex items-center justify-center bg-[#101111]"}>
-      <h1
+    <div aria-hidden="true" className={introComplete ? "hidden" : "intro-screen fixed inset-0 z-[60] flex items-center justify-center bg-[#101111]"}>
+      <div
         ref={nameRef}
-        aria-label="Sahil Singh"
         className="flex flex-col items-center gap-1 font-mono font-bold text-brand whitespace-nowrap"
       >
         <span data-intro-word className="text-[min(20vw,30svh)] leading-none tracking-[-0.05em]">
@@ -96,7 +95,7 @@ export const IntroSection = ({
         <span data-intro-word className="text-[min(20vw,30svh)] leading-none tracking-[-0.05em]">
           <BlurText as="span" text="SINGH" animateBy="chars" className="block" />
         </span>
-      </h1>
+      </div>
     </div>
   );
 };

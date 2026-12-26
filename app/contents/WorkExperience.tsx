@@ -28,7 +28,7 @@ const experienceSteps: ExperienceStep[] = [
     location: "Remote, India",
     stack: ["AI workflows", "AI agents", "Reusable skills", "Extension", "Expo", "Zustand", "Tailwind", "React", "React Native"],
     description: [
-      "Increased **transaction success from 92% to over 99%** by implementing safeguards.",
+      "Increased the success rate of **initiated transactions from 92% to over 99%** by investigating failures and adding safeguards before submission.",
       "Integrated an aggregated mobile portfolio, **increasing user engagement by 20%**.",
       "Integrated end-to-end mobile testing, increasing coverage to **85% of critical journeys**.",
       "Reduced over-the-air update time **from two minutes to 30 seconds** and **production fix turnaround by 80%**.",
@@ -44,9 +44,9 @@ const experienceSteps: ExperienceStep[] = [
     location: "Remote, India",
     stack: ["Next.js", "Material Design", "React", "React Native", "Redux", "TypeScript"],
     description: [
-      "Led a team of three frontend engineers to deliver **four production-ready apps in six months**, used by **800K–1M users**, with **60% code reuse** and **load times under two seconds**.",
-      "Integrated multiple payment providers and EMI options, improving **payment success rates by approximately 25%**.",
-      "Built CI/CD pipelines with Fastlane and GitHub Actions that reduced mobile build and deployment time **from 90 minutes to 10 minutes**.",
+      "Led a team of three frontend engineers to deliver **four production-ready apps in six months**, with **60% code reuse** and **load times under two seconds**. The website received **800K–1M visitors per month**.",
+      "Integrated multiple payment providers and EMI options, increasing **payments by approximately 25%** by giving customers more ways to pay.",
+      "Built CI/CD pipelines with Fastlane and GitHub Actions, reducing both developer time and elapsed build and deployment time **from around 90 minutes to 10 minutes**.",
       "Helped deliver the **Dubai rollout in one week** by adding language and currency support to the CMS and landing pages."
     ],
   },
